@@ -1,0 +1,15 @@
+{
+  "name": "karem-plugins",
+  "owner": {
+    "name": "Karem"
+  },
+  "displayName": "Karem's Plugins",
+  "description": "Custom Claude Code plugins by Karem",
+  "plugins": [
+    {
+      "name": "karem-arabic-presentation",
+      "source": "./",
+      "description": "Generate beautiful bilingual Arabic/English HTML presentations with full RTL support, stunning animations, and professional design"
+    }
+  ]
+}

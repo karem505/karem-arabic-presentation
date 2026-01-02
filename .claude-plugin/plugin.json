@@ -1,0 +1,19 @@
+{
+  "name": "karem-arabic-presentation",
+  "description": "Generate beautiful bilingual Arabic/English HTML presentations with RTL support, animations, SVG icons, and professional dark theme",
+  "version": "1.0.0",
+  "author": {
+    "name": "Karem"
+  },
+  "keywords": [
+    "presentation",
+    "arabic",
+    "rtl",
+    "html",
+    "slides",
+    "bilingual",
+    "animations",
+    "slideshow",
+    "powerpoint-alternative"
+  ]
+}

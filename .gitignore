@@ -1,0 +1,16 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated presentations (keep them out of the repo)
+*.generated.html
+
+# Python cache
+__pycache__/
+*.py[cod]
